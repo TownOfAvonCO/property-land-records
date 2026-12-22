@@ -12976,6 +12976,44 @@
     "group": 7
   },
   {
+    "name": "avon-layer-manager",
+    "manifest": {
+      "name": "avon-layer-manager",
+      "label": "Avon Layer Manager",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Town of Avon GIS",
+      "description": "Configurable virtual layer catalog for engineering maps",
+      "copyright": "",
+      "license": "",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "settingDependency": [
+        "jimu-arcgis"
+      ],
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 340,
+        "height": 600
+      },
+      "properties": {}
+    },
+    "i18nLabel": {
+      "en": "Avon Layer Manager' "
+    },
+    "i18nDescription": {
+      "en": null
+    },
+    "uri": "widgets/avon-layer-manager/",
+    "icon": "widgets/avon-layer-manager/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
     "name": "camera-change-request",
     "manifest": {
       "name": "camera-change-request",
